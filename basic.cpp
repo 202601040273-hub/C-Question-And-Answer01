@@ -27,4 +27,6 @@ int main(){
 	perimeter=2*(length+width);
 	cout<<"area of rectangle is : "<<area<<endl;
 	cout<<"Perimeter of rectangle is : "<<perimeter<<endl;
+	return 0;
 }
+
