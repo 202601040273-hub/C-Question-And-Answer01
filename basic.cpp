@@ -77,5 +77,6 @@ int main(){
 	cout<<" number1 < number2 : "<<(num1<num2)<<endl;
 	cout<<" number1 >= number2 : "<<(num1>=num2)<<endl;
 	cout<<" number1 <= number2 : "<<(num1<=num2)<<endl;
+	return 0;
 }
 
